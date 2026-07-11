@@ -122,31 +122,5 @@ http://localhost:5000
 - Track monthly sales
 - Delete products
 
----
 
-## 📈 Future Enhancements
 
-- User Authentication
-- Barcode Scanner Integration
-- QR Code Billing
-- Customer Management
-- Supplier Management
-- Inventory Alerts
-- Online Payments
-- Dashboard Analytics
-- Cloud Deployment
-
----
-
-## 👨‍💻 Author
-
-**Rahul Khandelwal**
-
-- GitHub: https://github.com/YOUR_GITHUB_USERNAME
-- LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
-
----
-
-## ⭐ Support
-
-If you found this project useful, consider giving it a ⭐ on GitHub.
