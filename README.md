@@ -63,49 +63,13 @@ RetailHub24x7/
 
 ---
 
-## ⚙️ Installation
-
-### Clone the repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/RetailHub24x7.git
-```
-
-### Navigate to the project
-
-```bash
-cd RetailHub24x7
-```
-
-### Install dependencies
+#### 🚀 Run the Project
 
 ```bash
 npm install
-```
-
-### Install backend dependencies
-
-```bash
 cd backend
-npm install
-```
-
-### Start MongoDB
-
-Ensure MongoDB is installed and running on your system.
-
-### Run the application
-
-```bash
 node server.js
 ```
-
-Open your browser and visit:
-
-```
-http://localhost:5000
-```
-
 ---
 
 ## 💡 Key Functionalities
